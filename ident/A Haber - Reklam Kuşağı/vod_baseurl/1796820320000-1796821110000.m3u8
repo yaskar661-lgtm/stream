@@ -1,0 +1,200 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:2430522
+#EXT-X-PLAYLIST-TYPE:VOD
+#EXT-X-TARGETDURATION:10
+#EXTINF:4.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820320000.ts
+#EXT-X-DISCONTINUITY
+#EXT-X-PROGRAM-DATE-TIME:2026-12-09T12:45:24.000+00:00
+#EXTINF:6.000000, no desc,ADV-IN=0,ADV-TYPE=ADV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820320000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820330000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820340000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820350000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820360000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820370000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820380000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820390000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820400000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820410000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820420000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820430000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820440000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820450000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820460000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820470000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820480000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820490000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820500000_era.ts
+#EXTINF:8.000000, no desc,ADV-OUT=8000
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820510000_era.ts
+#EXT-X-DISCONTINUITY
+#EXT-X-PROGRAM-DATE-TIME:2026-12-09T12:48:38.000+00:00
+#EXTINF:2.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820510000.ts
+#EXTINF:8.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820520000.ts
+#EXT-X-DISCONTINUITY
+#EXT-X-PROGRAM-DATE-TIME:2026-12-09T12:48:48.000+00:00
+#EXTINF:2.000000, no desc,ADV-IN=0,ADV-TYPE=ADV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820520000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820530000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820540000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820550000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820560000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820570000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820580000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820590000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820600000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820610000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820620000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820630000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820640000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820650000_era.ts
+#EXTINF:10.000000, no desc,ADV-OUT=10000
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820660000_era.ts
+#EXT-X-DISCONTINUITY
+#EXT-X-PROGRAM-DATE-TIME:2026-12-09T12:51:10.000+00:00
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820670000.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820680000.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820690000.ts
+#EXTINF:8.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820700000.ts
+#EXT-X-DISCONTINUITY
+#EXT-X-PROGRAM-DATE-TIME:2026-12-09T12:51:48.000+00:00
+#EXTINF:2.000000, no desc,ADV-IN=0,ADV-TYPE=ADV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820700000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820710000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820720000_era.ts
+#EXTINF:10.000000, no desc,ADV-OUT=10000
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820730000_era.ts
+#EXT-X-DISCONTINUITY
+#EXT-X-PROGRAM-DATE-TIME:2026-12-09T12:52:20.000+00:00
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820740000.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820750000.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820760000.ts
+#EXT-X-DISCONTINUITY
+#EXT-X-PROGRAM-DATE-TIME:2026-12-09T12:52:50.000+00:00
+#EXTINF:10.000000, no desc,ADV-IN=0,ADV-TYPE=ADV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820770000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820780000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820790000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820800000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820810000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820820000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820830000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820840000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820850000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820860000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820870000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820880000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820890000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820900000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820910000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820920000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820930000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820940000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820950000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820960000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820970000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820980000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796820990000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821000000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821010000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821020000_era.ts
+#EXTINF:8.000000, no desc,ADV-OUT=8000
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821030000_era.ts
+#EXT-X-DISCONTINUITY
+#EXT-X-PROGRAM-DATE-TIME:2026-12-09T12:57:18.000+00:00
+#EXTINF:2.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821030000.ts
+#EXTINF:8.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821040000.ts
+#EXT-X-DISCONTINUITY
+#EXT-X-PROGRAM-DATE-TIME:2026-12-09T12:57:28.000+00:00
+#EXTINF:2.000000, no desc,ADV-IN=0,ADV-TYPE=ADV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821040000_era.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821050000_era.ts
+#EXTINF:8.000000, no desc,ADV-OUT=8000
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821060000_era.ts
+#EXT-X-DISCONTINUITY
+#EXT-X-PROGRAM-DATE-TIME:2026-12-09T12:57:48.000+00:00
+#EXTINF:2.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821060000.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821070000.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821080000.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821090000.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821100000.ts
+#EXTINF:10.000000, no desc
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p-1796821110000.ts
+#EXT-X-ENDLIST
