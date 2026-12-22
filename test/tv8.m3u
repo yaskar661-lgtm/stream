@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1, TV8
+https://tv8-m3u8.onrender.com/master.m3u8
+#EXTINF:-1, TV8 Buçuk
+https://tv8-bucuk-m3u8.onrender.com/master.m3u8
