@@ -1,0 +1,13 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:12
+#EXT-X-MEDIA-SEQUENCE:9471227
+#EXT-X-DISCONTINUITY-SEQUENCE:66307
+#EXT-X-PROGRAM-DATE-TIME:2026-12-24T12:52:48.694Z
+#EXTINF:10.0
+https://ciner-live.daioncdn.net/haberturktv/haberturktv/crea/9c2e0edb-f371-4d4f-843d-f94114122211/487/487347726641974867_1080p_01.ts
+#EXTINF:10.0
+https://ciner-live.daioncdn.net/haberturktv/haberturktv/crea/9c2e0edb-f371-4d4f-843d-f94114122211/487/487347726641974867_1080p_02.ts
+#EXTINF:10.0
+https://ciner-live.daioncdn.net/haberturktv/haberturktv/crea/9c2e0edb-f371-4d4f-843d-f94114122211/487/487347726641974867_1080p_03.ts
+#EXT-X-ENDLIST
