@@ -1,0 +1,14 @@
+{
+  "epgUrl": "https://iptv-epg.org/files/epg-tr.xml.gz",
+  "channels": [
+    {
+      "country": "Turkey",
+      "category": "Haber",
+      "id": "SZC.tr",
+      "epg_id": "SozcuTV.tr",
+      "name": "SZC (Youtube)",
+      "logo": "https://www.szctv.com.tr/lib/img/logo.png",
+      "url": "https://www.youtube.com/watch?v=ztmY_cCtUl0"
+    },
+  ]
+}  
