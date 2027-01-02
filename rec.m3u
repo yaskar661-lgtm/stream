@@ -58,9 +58,9 @@ https://tv-m3u8.onrender.com/rec/HT_SPOR_HD.m3u8
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/jpg/80d8999029533191ed8383fb12ccf042.jpg",EKOL SPORT
 https://tv-m3u8.onrender.com/rec/EKOL_SPORT.m3u8
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/jpg/14f516e981f4bc0961c5a162665814bf.jpg",TRT 1
-https://tv-m3u8.onrender.com/rec/TRT_1.m3u8
+https://tv-m3u8.onrender.com/rec/TRT_1.m3u8?target=1
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/jpg/14f516e981f4bc0961c5a162665814bf.jpg",TRT 1
-https://tv-m3u8.onrender.com/rec/TRT_1.m3u8
+https://tv-m3u8.onrender.com/rec/TRT_1.m3u8?target=2
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/jpg/9077322c9860d2cd30e3f5cc3d46d56d.jpg",STAR TV
 https://tv-m3u8.onrender.com/rec/STAR_TV.m3u8
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/jpg/7c5c8e0ca5549732e5ceda6fcc62748d.jpg",KANAL D
@@ -138,9 +138,9 @@ https://tv-m3u8.onrender.com/rec/Sinema_TV.m3u8
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/png/389d982cb693a94e1c6aae2ee5e34594.png",Sinema TV 2
 https://tv-m3u8.onrender.com/rec/Sinema_TV_2.m3u8
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/png/11ae72baa495a639e5193cbed5fd92da.png",Sinema TV Aksiyon
-https://tv-m3u8.onrender.com/rec/Sinema_TV_Aksiyon.m3u8
+https://tv-m3u8.onrender.com/rec/Sinema_TV_Aksiyon.m3u8?target=1
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/png/11ae72baa495a639e5193cbed5fd92da.png",Sinema TV Aksiyon
-https://tv-m3u8.onrender.com/rec/Sinema_TV_Aksiyon.m3u8
+https://tv-m3u8.onrender.com/rec/Sinema_TV_Aksiyon.m3u8?target=2
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/png/bb0d39dbbdee543eb42f4e77fd30c324.png",Sinema TV Komedi
 https://tv-m3u8.onrender.com/rec/Sinema_TV_Komedi.m3u8
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/png/aefea49a94d29d26305b35ffd21ca4e7.png",Sinema TV Yerli
